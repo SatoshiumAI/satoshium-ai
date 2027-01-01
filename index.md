@@ -63,7 +63,7 @@ Satoshium also contains operational Services outside the formal Suite. **Aegis**
 
 ## Universe Mapper
 
-The **Universe Mapper RC 0.1** remains an interim source-backed architecture workbench. Its earlier model predates completion of Beacon and Attestor and therefore requires reconciliation against the completed operational Suite before final browser-integration decisions.
+The **Universe Mapper RC 0.2 (Pre-1.0)** remains a temporary, read-only, source-backed architecture reference. It reflects the reconciled September 30, 2026 Satoshium Suite architecture and the audited October 2, 2026 checkpoint. All eight formal Suite institutions are represented as Operational, with operational evidence coverage INDETERMINATE. Developments after that checkpoint are outside this release's scope. The Mapper does not constitute independent runtime assurance, certification, Version 1.0, or permanent production integration.
 
 The Mapper describes architecture; it does not create institutional authority or canonical relationships.
 
